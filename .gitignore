@@ -1,0 +1,15 @@
+node_modules/
+profil/
+.env
+.evren_api_key
+ayarlar.env
+sohbetler/
+gorseller/
+videolar/
+yzera.log*
+oturum.json
+gecmis.json
+notlar.json
+__pycache__/
+*.pyc
+ayarlar.json
