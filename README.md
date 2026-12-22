@@ -9,6 +9,9 @@ Model tarafı EVREN LLM API'sinde çalışır; istenirse bilgisayarda komut çal
 >
 > *Built without any coding knowledge and without writing a single line of code, developed with 100% ORGANIC AI tools; its interface, add-ons, etc. were developed with YZERA.*
 
+![YZERA ana sayfa](screenshots/01-main-tr.png)
+
+![YZERA sohbet](screenshots/02-main-tr.png)
 
 ---
 
